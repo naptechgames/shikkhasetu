@@ -24,8 +24,9 @@ class ApiClient {
   final String? token;
   final http.Client _http;
 
-  /// Long enough for a free cloud server that has to wake up first.
-  static const _timeout = Duration(seconds: 60);
+  /// Long enough for a free cloud server that has to wake up first
+  /// (a cold start was measured at about 110 seconds).
+  static const _timeout = Duration(seconds: 180);
 
   ApiClient({required this.baseUrl, this.token, http.Client? httpClient}) : _http = httpClient ?? http.Client();
 

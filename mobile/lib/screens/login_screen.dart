@@ -119,7 +119,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   FilledButton(
                     key: const Key('submit'),
                     onPressed: _busy ? null : _submit,
-                    child: Text(_busy ? 'Please wait…' : (_registerMode ? 'Create student account' : 'Log in')),
+                    child: Text(_busy ? 'Please wait… (first time can take 2 minutes)' : (_registerMode ? 'Create student account' : 'Log in')),
                   ),
                   TextButton(
                     onPressed: _busy ? null : () => setState(() => _registerMode = !_registerMode),
